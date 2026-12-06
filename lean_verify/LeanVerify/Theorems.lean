@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms picus_woodpecker_fuzzer_reentrancy_blocked
+#print axioms picus_woodpecker_fuzzer_underpaid_rejected
+#print axioms picus_woodpecker_fuzzer_zero_owner_rejected
+#print axioms picus_woodpecker_fuzzer_mint_preserves_cap
+#print axioms picus_woodpecker_fuzzer_mint_conserves_supply_diff
+end LeanVerify
